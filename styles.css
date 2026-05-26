@@ -1,0 +1,210 @@
+.header {
+    display: flex;
+    justify-content: space-between; /* Logo a la izquierda, menú a la derecha */
+    align-items: center;
+    background-color: lightgreen; 
+    padding: 15px 50px;
+    color: black;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.nav a {
+    color: black;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 0.9rem;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between; /* Texto izquierda, imagen derecha */
+    align-items: center;
+    padding: 60px 80px;
+    gap: 40px;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-text h1 {
+    font-size: 2.8rem;
+    color: #111;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-text h1 span {
+    color: red; /* Color morado para destacar */
+}
+
+.hero-text p {
+    color: #666;
+    margin-bottom: 30px;
+    font-size: 1.1rem;
+    max-width: 450px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.btn-primary {
+    background-color: lightgreen;
+    color: black;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: red;
+    border: 2px solid red;
+    padding: 12px 24px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 1000px;
+    border-radius: 20px; /* Bordes redondeados de la foto */
+    object-fit: cover;
+}
+
+/* --- 3. BENEFICIOS --- */
+.beneficios {
+    display: flex;
+    justify-content: space-around; /* 3 ítems centrados y distribuidos */
+    background-color: lightgreen; /* Fondo morado muy claro */
+    padding: 30px 50px;
+}
+
+.beneficio-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    max-width: 300px;
+}
+
+.icon-circle {
+    background-color: white;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2rem;
+}
+
+.beneficio-item h3 {
+    font-size: 1rem;
+    margin-bottom: 4px;
+}
+
+.beneficio-item p {
+    font-size: 0.85rem;
+    color: #555;
+}
+
+/* --- 4. PRODUCTOS --- */
+.productos-section {
+    padding: 60px 50px;
+    text-align: center;
+}
+
+.productos-section h2 {
+    margin-bottom: 4px;
+    font-size: 1.6rem;
+}
+
+/* Línea decorativa debajo del título */
+.productos-section h2::after {
+    content: '';
+    display: block;
+    width: 80px;
+    height: 3px;
+    background-color: lightgreen;
+    margin: 8px auto 40px auto;
+}
+
+.productos-container {
+    display: flex;
+    justify-content: space-between; /* 4 tarjetas en fila y espaciadas */
+    gap: 20px;
+}
+
+.card {
+    flex: 1;
+    background-color: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05); /* Sombra suave */
+    text-align: left;
+    border: 1px solid #f3f4f6;
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.card-info {
+    padding: 15px;
+}
+
+.card-info h3 {
+    font-size: 1rem;
+    display: inline-block;
+}
+
+.price {
+    float: right; /* Mueve el precio a la derecha */
+    font-weight: bold;
+    font-size: 0.95rem;
+}
+
+.card-info p {
+    font-size: 0.8rem;
+    color: #666;
+    margin-top: 10px;
+    clear: both; /* Limpia el float del precio */
+}
+
+/* --- 5. FOOTER --- */
+.footer {
+    display: flex;
+    justify-content: space-between; /* Texto izq, redes centro, texto der */
+    align-items: center;
+    background-color: green; /* Fondo oscuro */
+    color: whitesmoke;
+    padding: 20px 50px;
+    font-size: 0.8rem;
+}
+
+.footer-center {
+    display: flex;
+    gap: 30px;
+    text-size-adjust: 50px;
+}
+
+.footer-center a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
